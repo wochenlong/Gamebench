@@ -1,5 +1,7 @@
 # Gamebench 开发手册
 
+**软偏好写进文档，硬约束交给程序。** 能明确判定的底线，用脚本、测试或权限机制执行。尚未落实的检查要标明。
+
 ## 开工
 先读 `docs/status.md`、`docs/requirements.md` 和当前任务涉及的脚本与测试。仓库内维护通用工位模板，`templates/workspace/` 是用户新项目的起点。根目录 `workspace.json` 记录本仓库状态，`docs/status.md` 由工具生成。
 

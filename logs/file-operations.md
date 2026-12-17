@@ -121,3 +121,12 @@
 2026-12-18 01:17:53 +08:00 | Codex | 编辑 | templates/workspace/AGENTS.md | 轻量搭建与技能按需读取。
 2026-12-18 01:17:53 +08:00 | Codex | 编辑 | templates/workspace/README.md | 轻量搭建与技能按需读取。
 2026-12-18 01:17:53 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/workflow.md | 轻量搭建与技能按需读取。
+
+2026-12-18 01:23:44 +08:00 | Codex | 新建 | templates/workspace/docs/skills/collaboration.md | 分层维护工位基本原则和按需技能。
+2026-12-18 01:23:44 +08:00 | Codex | 新建 | templates/workspace/docs/skills/rules.md | 分层维护工位基本原则和按需技能。
+2026-12-18 01:23:44 +08:00 | Codex | 编辑 | AGENTS.md | 分层维护工位基本原则和按需技能。
+2026-12-18 01:23:44 +08:00 | Codex | 编辑 | README.md | 分层维护工位基本原则和按需技能。
+2026-12-18 01:23:44 +08:00 | Codex | 编辑 | docs/decisions.md | 分层维护工位基本原则和按需技能。
+2026-12-18 01:23:44 +08:00 | Codex | 编辑 | logs/handoffs.md | 分层维护工位基本原则和按需技能。
+2026-12-18 01:23:44 +08:00 | Codex | 编辑 | templates/workspace/AGENTS.md | 分层维护工位基本原则和按需技能。
+2026-12-18 01:23:44 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/playtest.md | 分层维护工位基本原则和按需技能。
