@@ -103,3 +103,11 @@
 2026-12-18 00:03:10 +08:00 | Codex | 编辑 | templates/workspace/docs/project.md | 整合 IryNeko 系列的质量控制与场景复用方法。
 2026-12-18 00:03:10 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/README.md | 整合 IryNeko 系列的质量控制与场景复用方法。
 2026-12-18 00:03:10 +08:00 | Codex | 编辑 | templates/workspace/docs/templates/task.md | 整合 IryNeko 系列的质量控制与场景复用方法。
+
+2026-12-18 01:14:13 +08:00 | Codex | 编辑 | README.md | 精简游戏验收经验。
+2026-12-18 01:14:13 +08:00 | Codex | 编辑 | docs/decisions.md | 精简游戏验收经验。
+2026-12-18 01:14:13 +08:00 | Codex | 编辑 | docs/design.md | 精简游戏验收经验。
+2026-12-18 01:14:13 +08:00 | Codex | 编辑 | logs/handoffs.md | 精简游戏验收经验。
+2026-12-18 01:14:13 +08:00 | Codex | 编辑 | templates/workspace/AGENTS.md | 精简游戏验收经验。
+2026-12-18 01:14:13 +08:00 | Codex | 编辑 | templates/workspace/docs/project.md | 精简游戏验收经验。
+2026-12-18 01:14:13 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/workflow.md | 精简游戏验收经验。

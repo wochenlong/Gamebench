@@ -23,5 +23,6 @@ game-workspace/
 
 ## 更新日志
 
+- **2026-12-18** · 新增[游戏验收清单](templates/workspace/docs/skills/workflow.md#游戏验收)，按改动选用。
 - **2026-12-18** · 参考 [IryNeko 的 AI 编程系列](docs/design.md#iryneko-的-ai-编程系列)，补充需求验收、跨会话交接与经验复用指引。
 - **2026-12-17** · 首版上线。一句提示词即可搭建空白工位，支持跨会话交接、旧文档到期归档与恢复。
