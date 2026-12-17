@@ -111,3 +111,13 @@
 2026-12-18 01:14:13 +08:00 | Codex | 编辑 | templates/workspace/AGENTS.md | 精简游戏验收经验。
 2026-12-18 01:14:13 +08:00 | Codex | 编辑 | templates/workspace/docs/project.md | 精简游戏验收经验。
 2026-12-18 01:14:13 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/workflow.md | 精简游戏验收经验。
+
+2026-12-18 01:17:53 +08:00 | Codex | 新建 | templates/workspace/docs/skills/playtest.md | 轻量搭建与技能按需读取。
+2026-12-18 01:17:53 +08:00 | Codex | 编辑 | README.md | 轻量搭建与技能按需读取。
+2026-12-18 01:17:53 +08:00 | Codex | 编辑 | docs/bootstrap.md | 轻量搭建与技能按需读取。
+2026-12-18 01:17:53 +08:00 | Codex | 编辑 | docs/decisions.md | 轻量搭建与技能按需读取。
+2026-12-18 01:17:53 +08:00 | Codex | 编辑 | docs/design.md | 轻量搭建与技能按需读取。
+2026-12-18 01:17:53 +08:00 | Codex | 编辑 | logs/handoffs.md | 轻量搭建与技能按需读取。
+2026-12-18 01:17:53 +08:00 | Codex | 编辑 | templates/workspace/AGENTS.md | 轻量搭建与技能按需读取。
+2026-12-18 01:17:53 +08:00 | Codex | 编辑 | templates/workspace/README.md | 轻量搭建与技能按需读取。
+2026-12-18 01:17:53 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/workflow.md | 轻量搭建与技能按需读取。

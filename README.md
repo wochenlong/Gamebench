@@ -5,7 +5,7 @@
 ## 复制给 AI
 
 ```text
-请阅读 https://github.com/wochenlong/Gamebench/blob/main/docs/bootstrap.md，按其中流程在当前工作区搭建游戏研发工位并验收。
+请阅读 https://github.com/wochenlong/Gamebench/blob/main/docs/bootstrap.md，在当前工作区搭建游戏研发工位并同步基本原则。
 ```
 
 ## 工位结构
@@ -23,6 +23,5 @@ game-workspace/
 
 ## 更新日志
 
-- **2026-12-18** · 新增[游戏验收清单](templates/workspace/docs/skills/workflow.md#游戏验收)，按改动选用。
-- **2026-12-18** · 参考 [IryNeko 的 AI 编程系列](docs/design.md#iryneko-的-ai-编程系列)，补充需求验收、跨会话交接与经验复用指引。
-- **2026-12-17** · 首版上线。一句提示词即可搭建空白工位，支持跨会话交接、旧文档到期归档与恢复。
+- **2026-12-18** · 简化搭建流程，预设技能按需启用。[方法来源](docs/design.md)
+- **2026-12-17** · 支持一句话搭建空白工位。
