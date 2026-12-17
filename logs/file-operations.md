@@ -131,6 +131,26 @@
 2026-12-18 01:23:44 +08:00 | Codex | 编辑 | templates/workspace/AGENTS.md | 分层维护工位基本原则和按需技能。
 2026-12-18 01:23:44 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/playtest.md | 分层维护工位基本原则和按需技能。
 
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | README.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | docs/bootstrap.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | docs/decisions.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | docs/requirements.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | logs/handoffs.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | scripts/gamebench.py | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | templates/workspace/.gitignore | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | templates/workspace/AGENTS.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 移动 | templates/workspace/docs/decisions.md → templates/workspace/docs/core/decisions.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 移动 | templates/workspace/docs/project.md → templates/workspace/docs/core/project.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/README.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/rules.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/workflow.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 移动 | templates/workspace/docs/templates/experience.md → templates/workspace/docs/work/templates/experience.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 移动 | templates/workspace/docs/templates/task.md → templates/workspace/docs/work/templates/task.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | templates/workspace/projects/README.md | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 新建 | templates/workspace/scripts/staging/.gitkeep | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 新建 | templates/workspace/trash/.gitkeep | 新工位目录与回收站兼容。
+2026-12-18 01:35:10 +08:00 | Codex | 编辑 | tests/test_workspace.py | 新工位目录与回收站兼容。
+
 2026-12-18 01:40:17 +08:00 | Codex | 编辑 | README.md | 轻量工位入口。
 2026-12-18 01:40:17 +08:00 | Codex | 编辑 | docs/bootstrap.md | 轻量工位入口。
 2026-12-18 01:40:17 +08:00 | Codex | 编辑 | docs/decisions.md | 轻量工位入口。
