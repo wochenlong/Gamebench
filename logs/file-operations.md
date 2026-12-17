@@ -155,3 +155,8 @@
 2026-12-18 01:40:17 +08:00 | Codex | 编辑 | docs/bootstrap.md | 轻量工位入口。
 2026-12-18 01:40:17 +08:00 | Codex | 编辑 | docs/decisions.md | 轻量工位入口。
 2026-12-18 01:40:17 +08:00 | Codex | 编辑 | logs/handoffs.md | 轻量工位入口。
+2026-12-18 02:12:58 +08:00 | Codex | 编辑 | README.md | Freefall 真机试玩规范与按需入口。
+2026-12-18 02:12:58 +08:00 | Codex | 编辑 | docs/bootstrap.md | Freefall 真机试玩规范与按需入口。
+2026-12-18 02:12:58 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/playtest.md | Freefall 真机试玩规范与按需入口。
+2026-12-18 02:12:58 +08:00 | Codex | 编辑 | docs/decisions.md | Freefall 真机试玩规范与按需入口。
+2026-12-18 02:12:58 +08:00 | Codex | 编辑 | logs/handoffs.md | Freefall 真机试玩规范与按需入口。

@@ -27,6 +27,7 @@ trash/
 - 动手前明确目标、边界和验收办法。保留用户改动，保护私密信息，遵循项目权限。
 - 优先复用 scripts/stable/，新工具在 scripts/staging/ 验证。操作说明放 docs/skills/。
 - 具体任务缺少方法时，按需从 https://github.com/wochenlong/Gamebench/tree/main/templates/workspace/docs/skills 选读单项，适配后留在本地。
+- 真机试玩时按需读取上述技能目录的 playtest.md。
 - 从实际入口验证，说明未验证项。进度变化时更新状态，重要决定和交接留痕。
 ```
 

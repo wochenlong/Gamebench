@@ -29,5 +29,6 @@ game-workspace/
 
 ## 更新日志
 
+- **2026-12-18** · [Windows 真机试玩](templates/workspace/docs/skills/playtest.md)加入 Freefall，支持 AI 连续操作并核对存档。
 - **2026-12-18** · 默认只创建目录、手册和状态页，技能与工具按需获取。[方法来源](docs/design.md)
 - **2026-12-17** · 支持一句话搭建空白工位。
