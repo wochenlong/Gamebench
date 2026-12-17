@@ -137,6 +137,9 @@ class WorkspaceTests(unittest.TestCase):
             with self.assertRaises(OSError):
                 gb.archive(self.root, data, True)
         data = gb.load(self.root)
+        report = gb.check(self.root, data)
+        self.assertFalse(report["ok"])
+        self.assertIn(data["archives"][0]["id"], " ".join(report["problems"]))
         gb.restore(self.root, data, data["archives"][0]["id"])
         self.assertEqual((self.root / "docs/old.md").read_bytes(), b"original\r\n")
 
@@ -144,6 +147,10 @@ class WorkspaceTests(unittest.TestCase):
         for path in ("../outside.md", "/outside.md", "docs/../../outside.md"):
             with self.assertRaises(ValueError):
                 gb.safe_path(self.root, path)
+
+    def test_noncanonical_root_is_normalized_for_containment(self):
+        alias = self.root / "docs" / ".."
+        self.assertEqual(gb.safe_path(alias, "workspace.json").resolve(), (self.root / "workspace.json").resolve())
 
     def test_symlink_is_rejected(self):
         link = self.root / "docs/link"

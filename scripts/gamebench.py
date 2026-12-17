@@ -46,7 +46,7 @@ def safe_path(root, value):
             break
         if part.is_symlink() or (hasattr(part, "is_junction") and part.is_junction()):
             raise ValueError(f"路径含符号链接或 junction: {value}")
-    if not target.resolve().is_relative_to(root):
+    if not target.resolve().is_relative_to(root.resolve()):
         raise ValueError(f"路径越出工位: {value}")
     return target
 
@@ -255,7 +255,8 @@ def check(root, data):
             source = safe_path(root, entry["source"])
             if not source.is_file() or source.read_text(encoding="utf-8") != stub_text(entry):
                 problems.append(f"归档索引异常 {entry['source']}")
-    archive_plan(root, data)
+    if not any(entry["state"] == "pending" for entry in data["archives"]):
+        archive_plan(root, data)
     return {"ok": not problems, "problems": problems, "revision": data["revision"]}
 
 
