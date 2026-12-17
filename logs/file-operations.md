@@ -1,0 +1,67 @@
+# 文件操作记录
+
+逐文件记录 `YYYY-MM-DD HH:mm:ss +08:00 | 作者 | 动作 | 相对路径 | 原因`。同任务连续编辑可合并，日志自身免记。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | .gitattributes | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | .github/workflows/check.yml | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | .gitignore | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | AGENTS.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 编辑 | README.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | docs/decisions.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | docs/design.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | docs/github.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | docs/project.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | docs/requirements.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | docs/skills/README.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | docs/status.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | logs/events.jsonl | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | logs/handoffs.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | projects/README.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | run/README.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | scripts/gamebench.py | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | scripts/github.py | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | templates/workspace/.gitignore | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | templates/workspace/AGENTS.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | templates/workspace/README.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | templates/workspace/docs/decisions.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | templates/workspace/docs/project.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | templates/workspace/docs/skills/README.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | templates/workspace/docs/templates/experience.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | templates/workspace/docs/templates/task.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | templates/workspace/logs/file-operations.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | templates/workspace/logs/handoffs.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | templates/workspace/projects/README.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | templates/workspace/run/README.md | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | tests/test_workspace.py | 通用工位基础版实现、使用说明与验收。
+
+2026-12-17 23:42:04 +08:00 | Codex | 新建 | workspace.json | 通用工位基础版实现、使用说明与验收。
