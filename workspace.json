@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "name": "Gamebench",
-  "revision": 3,
-  "updated_at": "2026-12-17T15:43:40+00:00",
+  "revision": 4,
+  "updated_at": "2026-12-17T15:44:50+00:00",
   "status": {
     "phase": "基础版待 PR 审查",
     "goal": "交付可运行的通用游戏研发工位",
-    "next": "等待 PR #1 CI 与独立审查",
-    "blockers": "独立审查待完成",
-    "evidence": "本地 17 项测试通过、1 项符号链接权限跳过；修复 Windows 短路径归一化及 pending 归档诊断；GitHub 功能分支已推送"
+    "next": "PR #1 独立审查，按反馈修改并合入",
+    "blockers": "独立审查尚未完成",
+    "evidence": "18 项本地回归中 17 通过、1 项因系统权限跳过；完整 CLI 冒烟与结构检查通过；功能分支和 PR 已提交"
   },
   "documents": [],
   "archives": []
