@@ -6,11 +6,10 @@ Gamebench is a game development workspace built for human–AI collaboration, em
 
 ## 复制给 AI，开始搭建
 
-把下面这段发给能联网并操作本地文件的 AI，补上你的游戏想法即可。
+把下面这段发给能联网并操作本地文件的 AI，无需提前确定游戏方向。
 
 ```text
 请阅读 https://github.com/wochenlong/Gamebench/blob/main/docs/bootstrap.md，按其中流程在当前工作区搭建游戏研发工位并验收。
-我想做的游戏是：【填写你的想法】。请先完成工位搭建，再根据这个想法整理项目定义与首个可玩切片。
 ```
 
 已将 Gamebench 下载到本地时，把链接换成 `Gamebench/docs/bootstrap.md` 的实际路径。后续换一个 AI 会话，让它先读工位中的 `AGENTS.md` 和 `docs/status.md`，即可从当前进度接手。
@@ -20,7 +19,7 @@ Gamebench is a game development workspace built for human–AI collaboration, em
 需要 Python 3.10+，运行时仅使用标准库。克隆本仓库后，在 Gamebench 目录执行。
 
 ```sh
-python scripts/gamebench.py init ../my-game-workspace --name "我的游戏"
+python scripts/gamebench.py init ../my-game-workspace --name "游戏研发工位"
 python scripts/gamebench.py check --root ../my-game-workspace
 ```
 
@@ -37,7 +36,7 @@ my-game-workspace/
 └── projects/                 实际游戏代码仓库
 ```
 
-从外层工位启动 AI，先填写 `docs/project.md`，让它读 `AGENTS.md` 和 `docs/status.md` 后再开始具体任务。
+从外层工位启动 AI，让它读 `AGENTS.md` 和 `docs/status.md` 后再开始具体任务。
 
 ## 持续维护
 
