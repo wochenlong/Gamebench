@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.venv/
+.gamebench.lock
+*.tmp
+projects/*
+!projects/README.md
+run/*
+!run/README.md

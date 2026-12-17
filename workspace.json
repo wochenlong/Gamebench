@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "name": "Gamebench",
+  "revision": 2,
+  "updated_at": "2026-12-17T15:42:04+00:00",
+  "status": {
+    "phase": "基础版待 PR 审查",
+    "goal": "交付可运行的通用游戏研发工位",
+    "next": "推送功能分支并验证远端 CI",
+    "blockers": "独立审查待完成",
+    "evidence": "本地 16 项测试通过、1 项符号链接权限跳过；生成工位独立 CLI 冒烟通过；Git 凭据适配器认证通过"
+  },
+  "documents": [],
+  "archives": []
+}
