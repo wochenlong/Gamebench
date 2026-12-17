@@ -93,3 +93,13 @@
 2026-12-17 23:57:09 +08:00 | Codex | 编辑 | logs/handoffs.md | 简化工位搭建及纯文字提交流程。
 
 2026-12-17 23:58:59 +08:00 | Codex | 编辑 | README.md | 精简首页并补充更新日志。
+
+2026-12-18 00:03:10 +08:00 | Codex | 新建 | templates/workspace/docs/skills/workflow.md | 整合 IryNeko 系列的质量控制与场景复用方法。
+2026-12-18 00:03:10 +08:00 | Codex | 编辑 | AGENTS.md | 整合 IryNeko 系列的质量控制与场景复用方法。
+2026-12-18 00:03:10 +08:00 | Codex | 编辑 | README.md | 整合 IryNeko 系列的质量控制与场景复用方法。
+2026-12-18 00:03:10 +08:00 | Codex | 编辑 | docs/decisions.md | 整合 IryNeko 系列的质量控制与场景复用方法。
+2026-12-18 00:03:10 +08:00 | Codex | 编辑 | docs/design.md | 整合 IryNeko 系列的质量控制与场景复用方法。
+2026-12-18 00:03:10 +08:00 | Codex | 编辑 | templates/workspace/AGENTS.md | 整合 IryNeko 系列的质量控制与场景复用方法。
+2026-12-18 00:03:10 +08:00 | Codex | 编辑 | templates/workspace/docs/project.md | 整合 IryNeko 系列的质量控制与场景复用方法。
+2026-12-18 00:03:10 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/README.md | 整合 IryNeko 系列的质量控制与场景复用方法。
+2026-12-18 00:03:10 +08:00 | Codex | 编辑 | templates/workspace/docs/templates/task.md | 整合 IryNeko 系列的质量控制与场景复用方法。

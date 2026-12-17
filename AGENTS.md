@@ -4,6 +4,8 @@
 先读 `docs/status.md`、`docs/requirements.md` 和当前任务涉及的脚本与测试。仓库内维护通用工位模板，`templates/workspace/` 是用户新项目的起点。根目录 `workspace.json` 记录本仓库状态，`docs/status.md` 由工具生成。
 
 ## 修改与验证
+开发任务先明确场景、输入输出、验收办法和判断人。查项目术语、已有结论与对应脚本，按需追踪定义和调用方。复杂任务先核对计划再动手，按阶段交接。反复失败且没有新证据时暂停重试，记录差异并排查前提。详见[质量控制与场景复用](templates/workspace/docs/skills/workflow.md)。
+
 先确认使用场景、输入输出和验收方式。复用 Python 标准库，支持 Python 3.10+、Windows、macOS、Linux，命令从任意工作目录可执行。新增外部依赖须说明用途。
 
 运行 `python -m unittest discover -s tests -v` 和 `python scripts/gamebench.py check --root .`。状态与归档涉及用户文件，验证冲突、重复执行、失败恢复、路径越界与链接行为。修改模板后验证实际初始化出的工位。
