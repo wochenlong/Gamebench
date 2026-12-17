@@ -130,3 +130,8 @@
 2026-12-18 01:23:44 +08:00 | Codex | 编辑 | logs/handoffs.md | 分层维护工位基本原则和按需技能。
 2026-12-18 01:23:44 +08:00 | Codex | 编辑 | templates/workspace/AGENTS.md | 分层维护工位基本原则和按需技能。
 2026-12-18 01:23:44 +08:00 | Codex | 编辑 | templates/workspace/docs/skills/playtest.md | 分层维护工位基本原则和按需技能。
+
+2026-12-18 01:40:17 +08:00 | Codex | 编辑 | README.md | 轻量工位入口。
+2026-12-18 01:40:17 +08:00 | Codex | 编辑 | docs/bootstrap.md | 轻量工位入口。
+2026-12-18 01:40:17 +08:00 | Codex | 编辑 | docs/decisions.md | 轻量工位入口。
+2026-12-18 01:40:17 +08:00 | Codex | 编辑 | logs/handoffs.md | 轻量工位入口。

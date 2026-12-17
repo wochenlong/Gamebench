@@ -5,7 +5,7 @@
 ## 复制给 AI
 
 ```text
-请阅读 https://github.com/wochenlong/Gamebench/blob/main/docs/bootstrap.md，在当前工作区搭建游戏研发工位并同步基本原则。
+请阅读 https://raw.githubusercontent.com/wochenlong/Gamebench/main/docs/bootstrap.md，在当前工作区搭建游戏研发工位并同步基本原则。
 ```
 
 ## 工位结构
@@ -13,15 +13,21 @@
 ```text
 game-workspace/
 ├── AGENTS.md       AI 工作手册
-├── workspace.json  项目状态与归档登记
-├── docs/           状态看板、设计决策与研发经验
-├── scripts/        可复用的自动化脚本
+├── docs/
+│   ├── status.md   当前进度
+│   ├── core/       项目定位与决策
+│   ├── skills/     操作指南与工具说明
+│   └── work/       阶段资料
+├── scripts/
+│   ├── stable/     稳定工具
+│   └── staging/    临时与试验脚本
 ├── run/            构建包、截图与临时产物
 ├── logs/           操作记录与工作交接
-└── projects/       游戏代码仓库
+├── projects/       游戏代码仓库
+└── trash/          回收站
 ```
 
 ## 更新日志
 
-- **2026-12-18** · 简化搭建流程，补充软硬规则、协作与试玩指引。[方法来源](docs/design.md)
+- **2026-12-18** · 默认只创建目录、手册和状态页，技能与工具按需获取。[方法来源](docs/design.md)
 - **2026-12-17** · 支持一句话搭建空白工位。
