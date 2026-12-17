@@ -150,3 +150,8 @@
 2026-12-18 01:35:10 +08:00 | Codex | 新建 | templates/workspace/scripts/staging/.gitkeep | 新工位目录与回收站兼容。
 2026-12-18 01:35:10 +08:00 | Codex | 新建 | templates/workspace/trash/.gitkeep | 新工位目录与回收站兼容。
 2026-12-18 01:35:10 +08:00 | Codex | 编辑 | tests/test_workspace.py | 新工位目录与回收站兼容。
+
+2026-12-18 01:40:17 +08:00 | Codex | 编辑 | README.md | 轻量工位入口。
+2026-12-18 01:40:17 +08:00 | Codex | 编辑 | docs/bootstrap.md | 轻量工位入口。
+2026-12-18 01:40:17 +08:00 | Codex | 编辑 | docs/decisions.md | 轻量工位入口。
+2026-12-18 01:40:17 +08:00 | Codex | 编辑 | logs/handoffs.md | 轻量工位入口。
