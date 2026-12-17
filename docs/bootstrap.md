@@ -7,9 +7,9 @@
 
 ```sh
 python "<仓库路径>/scripts/gamebench.py" init game-workspace --name "游戏研发工位"
-python game-workspace/scripts/gamebench.py status update --root game-workspace --expected-revision N --phase "工位就绪" --goal "准备开发环境" --next "等待任务" --blockers "无" --evidence "初始化完成"
+python game-workspace/scripts/stable/gamebench.py status update --root game-workspace --expected-revision N --phase "工位就绪" --goal "准备开发环境" --next "等待任务" --blockers "无" --evidence "初始化完成"
 ```
 
-若当前目录或目标已是工位，跳过以上命令，保留现有状态和自定义规则，仅补齐缺失文件与相容的基本原则。避免嵌套和覆盖已有文件。
+执行前先检查。若当前目录或目标已是工位，跳过以上命令，保留现有状态和自定义规则，仅补齐缺失文件与相容的基本原则。避免嵌套和覆盖已有文件。
 
-3. 在工位根目录读取并遵循 `AGENTS.md`，执行 `python scripts/gamebench.py check`。成功只回复工位路径和检查结果，失败说明具体阻碍。
+3. 在工位根目录读取并遵循 `AGENTS.md`，执行 `python scripts/stable/gamebench.py check`（旧工位用原入口 `scripts/gamebench.py`）。成功只回复工位路径和检查结果，失败说明具体阻碍。

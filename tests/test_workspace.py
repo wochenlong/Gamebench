@@ -35,7 +35,33 @@ class WorkspaceTests(unittest.TestCase):
 
     def test_initialization_is_self_contained(self):
         self.assertTrue(gb.check(self.root, gb.load(self.root))["ok"])
-        self.assertTrue((self.root / "scripts/gamebench.py").is_file())
+        self.assertTrue((self.root / "scripts/stable/gamebench.py").is_file())
+
+    def test_layout_and_trash_command(self):
+        self.assertTrue((self.root / "docs/work/templates/task.md").is_file())
+        self.register()
+        self.assertEqual(self.cli("trash", "--apply"), 0)
+        entry = gb.load(self.root)["archives"][0]
+        self.assertTrue(entry["archive"].startswith("trash/"))
+        self.assertEqual(self.cli("restore", entry["id"]), 0)
+        self.assertEqual((self.root / "docs/old.md").read_bytes(), b"original\r\n")
+
+    def test_legacy_paths_restore(self):
+        data = self.register()
+        data.pop("layout_version")
+        for name in ("project.md", "decisions.md"):
+            (self.root / "docs/core" / name).rename(self.root / "docs" / name)
+        (self.root / "scripts/stable/gamebench.py").rename(self.root / "scripts/gamebench.py")
+        entry = gb.archive(self.root, data, True)["archived"][0]
+        legacy_path = "docs/archive/example/old.md"
+        (self.root / legacy_path).parent.mkdir(parents=True)
+        (self.root / entry["archive"]).rename(self.root / legacy_path)
+        entry["archive"] = legacy_path
+        gb.atomic_write(self.root / entry["source"], gb.stub_text(entry))
+        gb.save(self.root, data, "legacy")
+        self.assertEqual(self.cli("check"), 0)
+        self.assertEqual(self.cli("restore", entry["id"]), 0)
+        self.assertEqual((self.root / "docs/old.md").read_bytes(), b"original\r\n")
 
     def test_initialization_preserves_existing_target(self):
         sentinel = self.root / "keep.txt"

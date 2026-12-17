@@ -10,3 +10,5 @@ projects/*
 !projects/README.md
 run/*
 !run/README.md
+/scripts/staging/*
+!/scripts/staging/.gitkeep

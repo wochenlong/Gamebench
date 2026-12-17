@@ -118,9 +118,10 @@ def initialize(target, name):
     staging = Path(tempfile.mkdtemp(prefix=".gamebench-init-", dir=target.parent))
     try:
         shutil.copytree(template, staging, dirs_exist_ok=True)
-        (staging / "scripts").mkdir(exist_ok=True)
-        shutil.copy2(Path(__file__), staging / "scripts/gamebench.py")
-        data = {"schema_version": 1, "name": name, "revision": 0, "updated_at": timestamp(),
+        for folder in ("scripts/stable", "scripts/staging", "trash"):
+            (staging / folder).mkdir(parents=True, exist_ok=True)
+        shutil.copy2(Path(__file__), staging / "scripts/stable/gamebench.py")
+        data = {"schema_version": 1, "layout_version": 2, "name": name, "revision": 0, "updated_at": timestamp(),
                 "status": {"phase": "筹备", "goal": "定义首个可验收切片", "next": "填写项目定义与需求卡", "blockers": "待核实", "evidence": "工位初始化"},
                 "documents": [], "archives": []}
         save(staging, data, "init")
@@ -136,7 +137,8 @@ def document_path(root, value):
     relative = path.relative_to(root).as_posix()
     if not relative.startswith("docs/") or relative.startswith("docs/archive/") or path.suffix != ".md":
         raise ValueError("生命周期管理仅支持 docs/ 下的 Markdown 文档")
-    if relative in {"docs/status.md", "docs/decisions.md"}:
+    if relative.casefold() in {"docs/status.md", "docs/decisions.md", "docs/core/decisions.md",
+                               "docs/core/project.md", "docs/project.md", "docs/skills/readme.md"}:
         raise ValueError("状态看板与决策记录是常驻入口")
     if not path.is_file():
         raise ValueError(f"文档不存在: {relative}")
@@ -191,7 +193,7 @@ def archive(root, data, apply):
     for item in list(plan):
         identifier = uuid.uuid4().hex
         entry = {"id": identifier, "source": item["path"], "replacement": item["replacement"],
-                 "archive": f"docs/archive/{date.today().isoformat()}/{identifier}/{item['path'][5:]}",
+                 "archive": f"trash/{date.today().isoformat()}/{identifier}/{item['path']}",
                  "sha256": item["sha256"], "state": "pending", "time": timestamp()}
         source = safe_path(root, entry["source"])
         destination = safe_path(root, entry["archive"])
@@ -236,7 +238,18 @@ def restore(root, data, identifier):
 
 def check(root, data):
     problems = []
-    required = ["AGENTS.md", "workspace.json", "docs/status.md", "docs/project.md", "docs/decisions.md", "docs/skills/README.md", "logs/handoffs.md", "logs/file-operations.md", "scripts/gamebench.py", "run/README.md", "projects/README.md"]
+    required = ["AGENTS.md", "workspace.json", "docs/status.md", "docs/skills/README.md",
+                "logs/handoffs.md", "logs/file-operations.md", "run/README.md", "projects/README.md"]
+    layout = data.get("layout_version", 1)
+    if layout == 1:
+        required.extend(["docs/project.md", "docs/decisions.md", "scripts/gamebench.py"])
+    elif layout == 2:
+        required.extend(["docs/core/project.md", "docs/core/decisions.md", "scripts/stable/gamebench.py"])
+        for folder in ("docs/work", "scripts/staging", "trash"):
+            if not safe_path(root, folder).is_dir():
+                problems.append(f"缺少目录 {folder}")
+    else:
+        problems.append(f"未知工位布局 {layout}")
     for value in required:
         if not safe_path(root, value).is_file():
             problems.append(f"缺少 {value}")
@@ -266,7 +279,7 @@ def main(argv=None):
     init = commands.add_parser("init")
     init.add_argument("target", type=Path)
     init.add_argument("--name", required=True)
-    for name in ("check", "status", "retire", "archive", "restore"):
+    for name in ("check", "status", "retire", "trash", "archive", "restore"):
         command = commands.add_parser(name)
         command.add_argument("--root", type=Path, default=Path.cwd())
         if name == "status":
@@ -278,7 +291,7 @@ def main(argv=None):
             command.add_argument("path")
             command.add_argument("--replacement", required=True)
             command.add_argument("--after", required=True)
-        elif name == "archive":
+        elif name in ("trash", "archive"):
             command.add_argument("--apply", action="store_true")
         elif name == "restore":
             command.add_argument("id")
@@ -295,7 +308,7 @@ def main(argv=None):
                     result = check(root, data)
                 elif args.command == "retire":
                     result = retire(root, data, args.path, args.replacement, args.after)
-                elif args.command == "archive":
+                elif args.command in ("trash", "archive"):
                     result = archive(root, data, args.apply)
                 elif args.command == "restore":
                     result = restore(root, data, args.id)

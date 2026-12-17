@@ -9,7 +9,7 @@
 - 素材来源、许可证、署名与发布授权：逐项登记。
 - 对外发布渠道及授权人：待确认。
 
-当前状态维护于 `workspace.json`，阅读入口为 `docs/status.md`。方向与取舍追加 `docs/decisions.md`，每条注明日期、依据、影响和是否已确认。
+当前状态维护于 `workspace.json`，阅读入口为 `docs/status.md`。方向与取舍追加 `docs/core/decisions.md`，每条注明日期、依据、影响和是否已确认。
 
 ## 项目术语
 
